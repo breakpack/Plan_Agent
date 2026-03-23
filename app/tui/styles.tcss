@@ -1,0 +1,244 @@
+/* 기획팀 회의실 TUI 스타일 */
+
+Screen {
+    background: $surface;
+}
+
+/* 헤더 영역 */
+#header-bar {
+    dock: top;
+    height: 3;
+    background: $primary-darken-3;
+    color: $text;
+    content-align: center middle;
+    text-style: bold;
+    padding: 0 2;
+}
+
+#header-title {
+    text-align: center;
+    text-style: bold;
+    color: $text;
+    width: 1fr;
+}
+
+/* 메인 레이아웃 */
+#main-container {
+    layout: horizontal;
+    height: 1fr;
+}
+
+/* 좌측 사이드바 */
+#sidebar {
+    width: 28;
+    background: $panel;
+    border-right: thick $primary-darken-2;
+    padding: 1;
+}
+
+#sidebar-title {
+    text-align: center;
+    text-style: bold;
+    color: $primary-lighten-2;
+    margin-bottom: 1;
+}
+
+.agent-card {
+    height: 3;
+    margin-bottom: 0;
+    padding: 0 1;
+    background: $panel-darken-1;
+    border: round $primary-darken-1;
+}
+
+.agent-card.speaking {
+    background: $primary-darken-2;
+    border: round $primary;
+    text-style: bold;
+}
+
+.agent-card.done {
+    background: $success-darken-3;
+    border: round $success-darken-1;
+}
+
+#round-info {
+    margin-top: 1;
+    padding: 1;
+    background: $panel-darken-1;
+    border: round $warning-darken-2;
+    text-align: center;
+    height: auto;
+}
+
+#status-label {
+    margin-top: 1;
+    padding: 1;
+    text-align: center;
+    color: $text-muted;
+    height: auto;
+}
+
+/* 우측 메인 영역 */
+#content-area {
+    width: 1fr;
+    layout: vertical;
+}
+
+/* 토론 채팅 영역 */
+#discussion-panel {
+    height: 1fr;
+    border: round $primary-darken-2;
+    padding: 0;
+    margin: 0 1;
+}
+
+#chat-scroll {
+    height: 1fr;
+    scrollbar-gutter: stable;
+}
+
+#chat-container {
+    padding: 1;
+}
+
+/* 말풍선 스타일 */
+.speech-bubble {
+    margin: 0 0 1 0;
+    padding: 1 2;
+    border: round $primary-darken-1;
+    height: auto;
+    max-height: 20;
+    overflow-y: auto;
+}
+
+.speech-bubble.manager {
+    border: round dodgerblue;
+}
+
+.speech-bubble.researcher {
+    border: round green;
+}
+
+.speech-bubble.strategist {
+    border: round gold;
+}
+
+.speech-bubble.critic {
+    border: round red;
+}
+
+.speech-bubble.synthesizer {
+    border: round magenta;
+}
+
+.bubble-header {
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+.bubble-content {
+    color: $text;
+}
+
+/* 하단 입력/컨트롤 바 */
+#bottom-bar {
+    dock: bottom;
+    height: auto;
+    max-height: 14;
+    padding: 1;
+    background: $panel;
+    border-top: thick $primary-darken-2;
+}
+
+#topic-input {
+    margin-bottom: 1;
+}
+
+#brief-input {
+    height: 6;
+    min-height: 6;
+    margin-bottom: 1;
+    border: round $primary-darken-1;
+    background: $surface-darken-1;
+}
+
+#button-bar {
+    layout: horizontal;
+    height: 3;
+    align: center middle;
+}
+
+#button-bar Button {
+    margin: 0 1;
+}
+
+#btn-run {
+    background: $success;
+    color: $text;
+}
+
+#btn-stop {
+    background: $error;
+    color: $text;
+}
+
+#btn-export-md {
+    background: $primary;
+    color: $text;
+}
+
+#btn-export-json {
+    background: $warning;
+    color: $text;
+}
+
+/* 진행 바 */
+#progress-bar {
+    dock: bottom;
+    height: 1;
+    margin: 0 1;
+}
+
+/* 스트리밍 인디케이터 */
+.streaming-indicator {
+    color: $warning;
+    text-style: italic;
+}
+
+/* 설정 모달 */
+#config-modal {
+    align: center middle;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+#config-container {
+    width: 90;
+    height: 30;
+    background: $panel;
+    border: thick $warning;
+    padding: 1 2;
+}
+
+#config-title {
+    text-style: bold;
+    color: $warning;
+    margin-bottom: 1;
+}
+
+#config-help {
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+#config-editor {
+    height: 1fr;
+    border: round $warning-darken-2;
+    background: $surface-lighten-1;
+    margin-bottom: 1;
+}
+
+#config-actions {
+    height: 3;
+    align: right middle;
+}
