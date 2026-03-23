@@ -80,7 +80,7 @@ LMSTUDIO_BASE_URL=http://localhost:1234
 VLLM_BASE_URL=http://localhost:8000
 ```
 
-## Usage
+## Usage - 기본적으로 GUI 실행을 추천합니다.
 
 ### 1. CLI
 
